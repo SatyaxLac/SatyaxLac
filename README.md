@@ -1,14 +1,14 @@
 <h1 align="center">Hi 👋, I'm Satya Prakash</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Outfit&size=22&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Mechanical+Engineer+%40+IIITDM+Jabalpur;AI+%26+Deep+Learning+Enthusiast;1000%2B+DSA+Problems+Solved;Edge-AI+%26+Robotics+Developer;Always+Building+%26+Learning+🚀" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Outfit&size=22&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Engineer+%40+IIITDM+Jabalpur;AI+%26+Deep+Learning+Enthusiast;1000%2B+DSA+Problems+Solved;Edge-AI+%26+Robotics+Developer;Always+Building+%26+Learning+🚀" />
 </p>
 
 ---
 
 ## 💫 About Me
 
-I am a B.Tech student in **Mechanical Engineering** at **IIITDM Jabalpur** (Batch of 2027), where I bridge the gap between physical systems and artificial intelligence. My passion lies in developing **physics-guided AI**, **edge-AI / smart IoT systems**, and **robotics applications**. I combine core engineering principles with modern deep learning and computer vision to build systems that are responsive, intelligent, and efficient.
+I am a B.Tech student at **IIITDM Jabalpur** (Batch of 2027), where I bridge the gap between physical systems and artificial intelligence. My passion lies in developing **physics-guided AI**, **edge-AI / smart IoT systems**, and **robotics applications**. I combine core engineering principles with modern deep learning and computer vision to build systems that are responsive, intelligent, and efficient.
 
 - 🎓 **Education:** B.Tech in Mechanical Engineering, IIITDM Jabalpur (2023 – 2027)
 - 📍 **Location:** Jabalpur, MP, India
